@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "A multimodal EEG–EMG–IMU dataset of lower-limb locomotion in stroke patients and healthy adults",
+  "description": "A raw, BIDS-formatted multimodal dataset of synchronized continuous EEG, EMG, and IMU recordings from 70 participants (40 stroke patients and 30 healthy adults) performing lower-limb locomotion tasks. The tasks are level walking, obstacle crossing, step ascent, and step descent. Each recording has 139 channels sampled at 1000 Hz (59 EEG, 8 EMG, 72 IMU), with event tables and channel metadata, which supports research on gait and motor control after stroke.",
+  "methods_description": "Each participant completed one locomotion recording session. Signals were acquired at 1000 Hz with 59 EEG channels (CPz reference, AFz ground), 8 EMG channels, and 72 IMU channels stored as MISC. Recordings were exported to BIDS with MNE-BIDS without filtering, resampling, or sample-value transformation. Walking, obstacle-crossing, and step-ascent onsets were reviewed offline.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Peipei Gu": {},
     "Ziwen Guo": {
@@ -13,43 +18,6 @@
     "Meiyan Xu": {},
     "Haijie Liu": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.6084/m9.figshare.32002830.v1",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001604",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001604",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "A multimodal EEG–EMG–IMU dataset of lower-limb locomotion in stroke patients and healthy adults",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "17.41 GB (71 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".json",
-    ".md",
-    ".tsv",
-    ".txt"
-  ],
-  "description": "A raw, BIDS-formatted multimodal dataset of synchronized continuous EEG, EMG, and IMU recordings from 70 participants (40 stroke patients and 30 healthy adults) performing lower-limb locomotion tasks. Tasks include level walking, obstacle crossing, step ascent, and step descent. Each recording has 139 channels sampled at 1000 Hz, and event tables preserve the source annotations.",
-  "methods_description": "Each participant completed one session with one locomotion recording, acquired at 1000 Hz. Each recording has 59 EEG channels (CPz reference, AFz ground), 8 EMG channels, and 72 IMU channels stored as MISC. Walking, obstacle-crossing, and step-ascent onsets were reviewed offline. BIDS export used MNE-BIDS with no filtering, resampling, or sample-value transformation.",
   "keywords": [
     {
       "term": "EEG"
@@ -69,13 +37,43 @@
       "term": "locomotion"
     },
     {
-      "term": "Gait",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+      "term": "gait"
     },
     {
       "term": "lower limb"
     }
   ],
-  "source_hash": "877e023227c546048d4bdab7e45f121c1989c11c73ed36e609bdd35711171cb3"
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.32002830.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001604",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001604",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "17.41 GB (71 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv",
+    ".txt"
+  ],
+  "source_hash": "19f9d776fcb01d73a860f140ec72d6d0d9eadd5d1ffc527b71c4cb1d430c454c"
 }
