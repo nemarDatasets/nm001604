@@ -1,0 +1,85 @@
+{
+  "units": {
+    "LongName": "Physical unit of the channel values",
+    "Description": "Normalized physical unit recovered from the BDF signal header. Unit symbols are case-sensitive: uV denotes microvolt; g denotes standard gravity (approximately 9.80665 m/s^2); deg/s denotes degree per second; G denotes gauss (1 G = 1e-4 T); % denotes percent; bpm denotes beats per minute; mmHg denotes millimetre of mercury; and uS denotes microsiemens. Non-SI source units are retained without changing sample values."
+  },
+  "original_physical_dimension": {
+    "LongName": "Original BDF physical-dimension token",
+    "Description": "Verbatim physical-dimension token from the original source BDF signal header. For electrophysiological channels, uV/mm originated from the adjustable Neuracle waveform-display sensitivity and is normalized to uV in the units column; signal samples and BDF scaling are unchanged."
+  },
+  "qc_flag": {
+    "LongName": "Automated whole-channel QC flag",
+    "Description": "Export-time read-only whole-channel QC result. bad satisfies at least one automatic criterion; review contains a nonzero digital-rail occupancy below the automatic bad threshold; good satisfies neither condition.",
+    "Levels": {
+      "good": "No automatic whole-channel QC finding",
+      "review": "Brief digital-rail contact requiring review",
+      "bad": "At least one automatic bad-channel criterion met"
+    }
+  },
+  "qc_reasons": {
+    "LongName": "Automated whole-channel QC reasons",
+    "Description": "Semicolon-separated machine-readable reasons supporting qc_flag; n/a means no automatic reason."
+  },
+  "nan_ratio": {
+    "LongName": "Non-finite sample ratio",
+    "Description": "Fraction of decoded samples that are non-finite."
+  },
+  "zero_ratio": {
+    "LongName": "Digital-zero sample ratio",
+    "Description": "Fraction of BDF 24-bit samples whose decoded digital code equals zero."
+  },
+  "rail_ratio": {
+    "LongName": "Digital-rail sample ratio",
+    "Description": "Fraction of samples equal to the channel-specific digital minimum or maximum declared in the BDF header."
+  },
+  "longest_rail_run_sec": {
+    "LongName": "Longest continuous digital-rail run",
+    "Description": "Duration in seconds of the longest uninterrupted run at either BDF digital limit.",
+    "Units": "s"
+  },
+  "sensor_module": {
+    "LongName": "Peripheral sensor module identifier",
+    "Description": "Numeric Neuracle peripheral-module identifier. Modules 9--16 are the colocated EMG/IMU modules retained for the primary analyses; n/a denotes channels without such a module assignment."
+  },
+  "side": {
+    "LongName": "Body side",
+    "Description": "Anatomical side of the peripheral sensor placement.",
+    "Levels": {
+      "left": "Left lower limb",
+      "right": "Right lower limb",
+      "n/a": "Not applicable or unavailable"
+    }
+  },
+  "body_location": {
+    "LongName": "Anatomical sensor location",
+    "Description": "Muscle over which the colocated EMG/IMU module was placed.",
+    "Levels": {
+      "tibialis anterior": "Tibialis anterior muscle",
+      "lateral gastrocnemius": "Lateral head of the gastrocnemius muscle",
+      "medial gastrocnemius": "Medial head of the gastrocnemius muscle",
+      "soleus": "Soleus muscle",
+      "n/a": "Not applicable or unavailable"
+    }
+  },
+  "sensor_type": {
+    "LongName": "Sensor component",
+    "Description": "Measurement component represented by the channel.",
+    "Levels": {
+      "surface EMG": "Surface electromyography",
+      "accelerometer": "Three-axis accelerometer component",
+      "gyroscope": "Three-axis angular-velocity component",
+      "magnetometer": "Three-axis magnetic-field component",
+      "n/a": "Not applicable or unavailable"
+    }
+  },
+  "axis": {
+    "LongName": "IMU measurement axis",
+    "Description": "Axis token from the acquisition channel label. The X, Y, and Z labels denote acquisition-device axes; their orientations and positive directions relative to anatomical coordinates could not be recovered from the source records. Sensors were mounted in a mirror-symmetric configuration between the left and right limbs, so identically labelled axes must not be assumed to represent the same signed anatomical direction across sides. n/a is used for non-IMU channels.",
+    "Levels": {
+      "X": "Acquisition-device X axis",
+      "Y": "Acquisition-device Y axis",
+      "Z": "Acquisition-device Z axis",
+      "n/a": "Not applicable"
+    }
+  }
+}

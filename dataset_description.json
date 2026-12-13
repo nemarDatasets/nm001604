@@ -1,0 +1,52 @@
+{
+  "Name": "A multimodal EEG–EMG–IMU dataset of lower-limb locomotion in stroke patients and healthy adults",
+  "BIDSVersion": "1.7.0",
+  "DatasetType": "raw",
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.12",
+      "Description": "BIDS organization and de-identification of synchronized BDF recordings; no signal filtering, resampling, or sample-value transformation was applied."
+    },
+    {
+      "Name": "MNE-Python",
+      "Version": "1.5.1",
+      "Description": "Reading source BDF metadata and event annotations during BIDS export."
+    },
+    {
+      "Name": "s02_export_public_bids_release.py",
+      "Version": "1.0.1",
+      "Description": "Project-specific public-release export, metadata normalization, privacy checks, and audit generation."
+    },
+    {
+      "Name": "prepare_release_1_0_2.py",
+      "Version": "1.0.2",
+      "Description": "Metadata and documentation revision dated 2026-09-10. BDF recordings are byte-identical to release 1.0.1; no signal processing or participant-value changes were applied."
+    },
+    {
+      "Name": "Release metadata revision",
+      "Version": "1.0.3",
+      "Description": "22 November 2026 documentation and metadata update. It clarifies the offline review scope for both cohorts and the symptom-onset calendar-day code. BDF recordings, participant values, event tables, channel tables, and analysis code match release 1.0.2."
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Peipei Gu",
+    "Ziwen Guo",
+    "Ruibo Wang",
+    "Bo Han",
+    "Meng Zhang",
+    "Zihao Xu",
+    "Meiyan Xu",
+    "Haijie Liu"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.32002830.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.32002830.v1"
+    }
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the Ethics Committee of Xuanwu Hospital, Capital Medical University."
+  ]
+}

@@ -1,0 +1,19 @@
+Creative Commons Attribution 4.0 International
+
+Except where otherwise stated, the de-identified data, metadata, and
+documentation in "A multimodal EEG–EMG–IMU dataset of lower-limb locomotion
+in stroke patients and healthy adults" are licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0).
+
+License:
+https://creativecommons.org/licenses/by/4.0/
+
+Users must provide appropriate attribution in accordance with CC BY 4.0,
+including citation of the dataset DOI, provide a link to the license, and
+indicate whether changes were made. Citation of the accompanying publication
+is requested when relevant.
+
+This license applies only to the de-identified public release and does not
+waive or override applicable privacy, personality, ethical, consent, or
+data-protection requirements. Third-party materials and software identified
+as having separate terms are not relicensed by this notice.

@@ -1,0 +1,48 @@
+{
+  "onset": {
+    "Description": "Event onset measured from the beginning of the recording.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event-marker duration. Task starts and ends are represented as separate point events, so these values are normally zero.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Stable public event code. Codes ending in 'e' denote the corresponding end marker; annotation review scope is specified below.",
+    "Levels": {
+      "0": "Rest start. Within each recording, the first 0/0e pair marks approximately 30 s of seated rest; subsequent pairs mark short standing-rest periods of nominally approximately 3 s.",
+      "0e": "End of the corresponding seated- or standing-rest period.",
+      "2": "Walking, left-side start.",
+      "2e": "Walking, left-side end.",
+      "10": "Walking, right-side start.",
+      "10e": "Walking, right-side end.",
+      "3": "Left-turn start label retained for completeness. Turn-related annotations were not reviewed offline in either cohort.",
+      "3e": "Left-turn end label retained for completeness. Turn-related annotations were not reviewed offline in either cohort.",
+      "11": "Right-turn start label retained for completeness. Turn-related annotations were not reviewed offline in either cohort; absence of this label does not establish that no right turn occurred.",
+      "11e": "Right-turn end label retained for completeness. Turn-related annotations were not reviewed offline in either cohort; absence of this label does not establish that no right turn occurred.",
+      "4": "Obstacle crossing, left-side start.",
+      "4e": "Obstacle crossing, left-side end.",
+      "5": "Obstacle crossing, right-side start.",
+      "5e": "Obstacle crossing, right-side end.",
+      "6": "Step ascent, left-side start.",
+      "6e": "Step ascent, left-side end.",
+      "8": "Step ascent, right-side start.",
+      "8e": "Step ascent, right-side end.",
+      "7": "Step descent, right-side start.",
+      "7e": "Step descent, right-side end.",
+      "9": "Step descent, left-side start.",
+      "9e": "Step descent, left-side end."
+    }
+  },
+  "sample": {
+    "Description": "Sample index of the event in the continuous recording."
+  },
+  "value": {
+    "Description": "Integer assigned within each recording by the BIDS export software. It is not a stable trigger code across participants; use trial_type for event identification."
+  },
+  "SideDefinition": "For walking, left and right identify the lifted foot. For obstacle crossing, step ascent, and step descent, they identify the leading foot. These anatomical sides do not by themselves mean affected or unaffected side; affected side is recorded separately in participants.tsv.",
+  "OnsetDefinition": "Movement onset denotes foot lift for walking, leading-foot lift for obstacle crossing, leading-foot departure from the floor for step ascent, and leading-foot departure from the platform for step descent. These definitions do not imply that all released event times were reviewed offline; see AnnotationSource for review scope.",
+  "AnnotationSource": "Walking, obstacle-crossing, and step-ascent onsets used in the reported technical-validation analyses were reviewed offline. Step-descent annotations (codes 7/7e and 9/9e) were not reviewed offline in either cohort. Step descent was excluded from technical validation. Turn-related codes 3/3e and 11/11e were not reviewed offline in either cohort and are retained for completeness. The public events table does not distinguish review status at the individual-row level.",
+  "TurnEventLimitation": "Turn-related annotations are not validated for consistent presence, direction, onset timing, duration, or kinematics. Missing 11/11e labels do not establish that right turns were not performed. Codes 3/3e and 11/11e are not recommended for turn analyses without independent re-annotation from the private source records.",
+  "ExactDuplicatePolicy": "One author-reviewed exact duplicate event row in sub-st18 is intentionally retained. Consumers should preserve event-row order and should not remove rows solely because all exported event fields are identical."
+}

@@ -1,0 +1,140 @@
+name	type	units	original_physical_dimension	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description	sensor_module	side	body_location	sensor_type	axis	qc_flag	qc_reasons	nan_ratio	zero_ratio	rail_ratio	longest_rail_run_sec
+Fpz	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+Fp1	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+Fp2	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+AF3	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+AF4	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+AF7	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+AF8	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+Fz	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	5.33807829e-06	0	0
+F1	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+F2	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+F3	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+F4	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+F5	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+F6	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+F7	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+F8	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+FCz	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+FC1	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+FC2	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+FC3	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	8.89679715e-06	0	0
+FC4	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	8.89679715e-06	0	0
+FC5	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	1.06761566e-05	0	0
+FC6	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+FT7	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+FT8	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+Cz	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+C1	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+C2	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+C3	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+C4	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+C5	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+C6	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+T7	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+T8	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+CP1	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+CP2	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+CP3	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+CP4	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	2.84697509e-05	0	0
+CP5	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+CP6	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+TP7	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+TP8	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+Pz	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	5.33807829e-06	0	0
+P3	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+P4	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+P5	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+P6	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+P7	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+P8	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+POz	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	7.11743772e-06	0	0
+PO3	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+PO4	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+PO5	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	3.55871886e-06	0	0
+PO6	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+PO7	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	6.04982206e-05	0	0
+PO8	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+Oz	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	5.33807829e-05	0	0
+O1	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	7.11743772e-06	0	0
+O2	EEG	uV	uV/mm	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a	n/a	n/a	n/a	n/a	n/a	good	n/a	0	0	0	0
+EMG9	EMG	uV	uV/mm	n/a	n/a	Surface EMG recorded over the left tibialis anterior (module 9).	1000.0	good	n/a	9	left	tibialis anterior	surface EMG	n/a	good	n/a	0	0	0	0
+GYR-X9	MISC	deg/s	dps	n/a	n/a	Acquisition-device X-axis angular velocity from module 9 over the left tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	9	left	tibialis anterior	gyroscope	X	good	n/a	0	0.00263345196	0	0
+GYR-Y9	MISC	deg/s	dps	n/a	n/a	Acquisition-device Y-axis angular velocity from module 9 over the left tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	9	left	tibialis anterior	gyroscope	Y	good	n/a	0	0.00466192171	0	0
+GYR-Z9	MISC	deg/s	dps	n/a	n/a	Acquisition-device Z-axis angular velocity from module 9 over the left tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	9	left	tibialis anterior	gyroscope	Z	good	n/a	0	0.00814946619	0	0
+ACC-X9	MISC	g	g	n/a	n/a	Acquisition-device X-axis acceleration from module 9 over the left tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	9	left	tibialis anterior	accelerometer	X	good	n/a	0	0.00379003559	0	0
+ACC-Y9	MISC	g	g	n/a	n/a	Acquisition-device Y-axis acceleration from module 9 over the left tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	9	left	tibialis anterior	accelerometer	Y	good	n/a	0	0	0	0
+ACC-Z9	MISC	g	g	n/a	n/a	Acquisition-device Z-axis acceleration from module 9 over the left tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	9	left	tibialis anterior	accelerometer	Z	good	n/a	0	0.000106761566	0	0
+MAG-X9	MISC	G	Gs	n/a	n/a	Acquisition-device X-axis magnetic field from module 9 over the left tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	9	left	tibialis anterior	magnetometer	X	good	n/a	0	0.000160142349	0	0
+MAG-Y9	MISC	G	Gs	n/a	n/a	Acquisition-device Y-axis magnetic field from module 9 over the left tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	9	left	tibialis anterior	magnetometer	Y	good	n/a	0	0.00451957295	0	0
+MAG-Z9	MISC	G	Gs	n/a	n/a	Acquisition-device Z-axis magnetic field from module 9 over the left tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	9	left	tibialis anterior	magnetometer	Z	good	n/a	0	0	0	0
+EMG10	EMG	uV	uV/mm	n/a	n/a	Surface EMG recorded over the left lateral gastrocnemius (module 10).	1000.0	good	n/a	10	left	lateral gastrocnemius	surface EMG	n/a	good	n/a	0	5.33807829e-06	0	0
+GYR-X10	MISC	deg/s	dps	n/a	n/a	Acquisition-device X-axis angular velocity from module 10 over the left lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	10	left	lateral gastrocnemius	gyroscope	X	good	n/a	0	0.00202846975	0	0
+GYR-Y10	MISC	deg/s	dps	n/a	n/a	Acquisition-device Y-axis angular velocity from module 10 over the left lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	10	left	lateral gastrocnemius	gyroscope	Y	good	n/a	0	0.00389679715	0	0
+GYR-Z10	MISC	deg/s	dps	n/a	n/a	Acquisition-device Z-axis angular velocity from module 10 over the left lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	10	left	lateral gastrocnemius	gyroscope	Z	good	n/a	0	0.0246263345	0	0
+ACC-X10	MISC	g	g	n/a	n/a	Acquisition-device X-axis acceleration from module 10 over the left lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	10	left	lateral gastrocnemius	accelerometer	X	good	n/a	0	0.00414590747	0	0
+ACC-Y10	MISC	g	g	n/a	n/a	Acquisition-device Y-axis acceleration from module 10 over the left lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	10	left	lateral gastrocnemius	accelerometer	Y	good	n/a	0	1.77935943e-05	0	0
+ACC-Z10	MISC	g	g	n/a	n/a	Acquisition-device Z-axis acceleration from module 10 over the left lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	10	left	lateral gastrocnemius	accelerometer	Z	good	n/a	0	0.00142348754	0	0
+MAG-X10	MISC	G	Gs	n/a	n/a	Acquisition-device X-axis magnetic field from module 10 over the left lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	10	left	lateral gastrocnemius	magnetometer	X	good	n/a	0	0.000854092527	0	0
+MAG-Y10	MISC	G	Gs	n/a	n/a	Acquisition-device Y-axis magnetic field from module 10 over the left lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	10	left	lateral gastrocnemius	magnetometer	Y	good	n/a	0	0.00665480427	0	0
+MAG-Z10	MISC	G	Gs	n/a	n/a	Acquisition-device Z-axis magnetic field from module 10 over the left lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	10	left	lateral gastrocnemius	magnetometer	Z	good	n/a	0	0.0037544484	0	0
+EMG11	EMG	uV	uV/mm	n/a	n/a	Surface EMG recorded over the left medial gastrocnemius (module 11).	1000.0	good	n/a	11	left	medial gastrocnemius	surface EMG	n/a	good	n/a	0	0	0	0
+GYR-X11	MISC	deg/s	dps	n/a	n/a	Acquisition-device X-axis angular velocity from module 11 over the left medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	11	left	medial gastrocnemius	gyroscope	X	good	n/a	0	0.00298932384	0	0
+GYR-Y11	MISC	deg/s	dps	n/a	n/a	Acquisition-device Y-axis angular velocity from module 11 over the left medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	11	left	medial gastrocnemius	gyroscope	Y	good	n/a	0	0.00370106762	0	0
+GYR-Z11	MISC	deg/s	dps	n/a	n/a	Acquisition-device Z-axis angular velocity from module 11 over the left medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	11	left	medial gastrocnemius	gyroscope	Z	good	n/a	0	0.00395017794	0	0
+ACC-X11	MISC	g	g	n/a	n/a	Acquisition-device X-axis acceleration from module 11 over the left medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	11	left	medial gastrocnemius	accelerometer	X	good	n/a	0	0.00024911032	0	0
+ACC-Y11	MISC	g	g	n/a	n/a	Acquisition-device Y-axis acceleration from module 11 over the left medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	11	left	medial gastrocnemius	accelerometer	Y	good	n/a	0	0	0	0
+ACC-Z11	MISC	g	g	n/a	n/a	Acquisition-device Z-axis acceleration from module 11 over the left medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	11	left	medial gastrocnemius	accelerometer	Z	good	n/a	0	0.00298932384	0	0
+MAG-X11	MISC	G	Gs	n/a	n/a	Acquisition-device X-axis magnetic field from module 11 over the left medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	11	left	medial gastrocnemius	magnetometer	X	good	n/a	0	0	0	0
+MAG-Y11	MISC	G	Gs	n/a	n/a	Acquisition-device Y-axis magnetic field from module 11 over the left medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	11	left	medial gastrocnemius	magnetometer	Y	good	n/a	0	7.11743772e-05	0	0
+MAG-Z11	MISC	G	Gs	n/a	n/a	Acquisition-device Z-axis magnetic field from module 11 over the left medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	11	left	medial gastrocnemius	magnetometer	Z	good	n/a	0	0	0	0
+EMG12	EMG	uV	uV/mm	n/a	n/a	Surface EMG recorded over the left soleus (module 12).	1000.0	good	n/a	12	left	soleus	surface EMG	n/a	good	n/a	0	0	0	0
+GYR-X12	MISC	deg/s	dps	n/a	n/a	Acquisition-device X-axis angular velocity from module 12 over the left soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	12	left	soleus	gyroscope	X	good	n/a	0	0.00195729537	0	0
+GYR-Y12	MISC	deg/s	dps	n/a	n/a	Acquisition-device Y-axis angular velocity from module 12 over the left soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	12	left	soleus	gyroscope	Y	good	n/a	0	0.000676156584	0	0
+GYR-Z12	MISC	deg/s	dps	n/a	n/a	Acquisition-device Z-axis angular velocity from module 12 over the left soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	12	left	soleus	gyroscope	Z	good	n/a	0	0.00733096085	0	0
+ACC-X12	MISC	g	g	n/a	n/a	Acquisition-device X-axis acceleration from module 12 over the left soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	12	left	soleus	accelerometer	X	good	n/a	0	0.000142348754	0	0
+ACC-Y12	MISC	g	g	n/a	n/a	Acquisition-device Y-axis acceleration from module 12 over the left soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	12	left	soleus	accelerometer	Y	good	n/a	0	0	0	0
+ACC-Z12	MISC	g	g	n/a	n/a	Acquisition-device Z-axis acceleration from module 12 over the left soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	12	left	soleus	accelerometer	Z	good	n/a	0	0.00268683274	0	0
+MAG-X12	MISC	G	Gs	n/a	n/a	Acquisition-device X-axis magnetic field from module 12 over the left soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	12	left	soleus	magnetometer	X	good	n/a	0	0	0	0
+MAG-Y12	MISC	G	Gs	n/a	n/a	Acquisition-device Y-axis magnetic field from module 12 over the left soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	12	left	soleus	magnetometer	Y	good	n/a	0	0	0	0
+MAG-Z12	MISC	G	Gs	n/a	n/a	Acquisition-device Z-axis magnetic field from module 12 over the left soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	12	left	soleus	magnetometer	Z	good	n/a	0	0	0	0
+EMG13	EMG	uV	uV/mm	n/a	n/a	Surface EMG recorded over the right tibialis anterior (module 13).	1000.0	good	n/a	13	right	tibialis anterior	surface EMG	n/a	good	n/a	0	0	0	0
+GYR-X13	MISC	deg/s	dps	n/a	n/a	Acquisition-device X-axis angular velocity from module 13 over the right tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	13	right	tibialis anterior	gyroscope	X	good	n/a	0	0.0185053381	0	0
+GYR-Y13	MISC	deg/s	dps	n/a	n/a	Acquisition-device Y-axis angular velocity from module 13 over the right tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	13	right	tibialis anterior	gyroscope	Y	good	n/a	0	0.00192170819	0	0
+GYR-Z13	MISC	deg/s	dps	n/a	n/a	Acquisition-device Z-axis angular velocity from module 13 over the right tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	13	right	tibialis anterior	gyroscope	Z	good	n/a	0	0.0103558719	0	0
+ACC-X13	MISC	g	g	n/a	n/a	Acquisition-device X-axis acceleration from module 13 over the right tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	13	right	tibialis anterior	accelerometer	X	good	n/a	0	0.00037366548	0	0
+ACC-Y13	MISC	g	g	n/a	n/a	Acquisition-device Y-axis acceleration from module 13 over the right tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	13	right	tibialis anterior	accelerometer	Y	good	n/a	0	1.77935943e-05	0	0
+ACC-Z13	MISC	g	g	n/a	n/a	Acquisition-device Z-axis acceleration from module 13 over the right tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	13	right	tibialis anterior	accelerometer	Z	good	n/a	0	0.000142348754	0	0
+MAG-X13	MISC	G	Gs	n/a	n/a	Acquisition-device X-axis magnetic field from module 13 over the right tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	13	right	tibialis anterior	magnetometer	X	good	n/a	0	0.00427046263	0	0
+MAG-Y13	MISC	G	Gs	n/a	n/a	Acquisition-device Y-axis magnetic field from module 13 over the right tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	13	right	tibialis anterior	magnetometer	Y	good	n/a	0	0.00137010676	0	0
+MAG-Z13	MISC	G	Gs	n/a	n/a	Acquisition-device Z-axis magnetic field from module 13 over the right tibialis anterior; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	13	right	tibialis anterior	magnetometer	Z	good	n/a	0	3.55871886e-05	0	0
+EMG14	EMG	uV	uV/mm	n/a	n/a	Surface EMG recorded over the right lateral gastrocnemius (module 14).	1000.0	good	n/a	14	right	lateral gastrocnemius	surface EMG	n/a	good	n/a	0	0	0	0
+GYR-X14	MISC	deg/s	dps	n/a	n/a	Acquisition-device X-axis angular velocity from module 14 over the right lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	14	right	lateral gastrocnemius	gyroscope	X	good	n/a	0	0.0100711744	0	0
+GYR-Y14	MISC	deg/s	dps	n/a	n/a	Acquisition-device Y-axis angular velocity from module 14 over the right lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	14	right	lateral gastrocnemius	gyroscope	Y	good	n/a	0	0.00122775801	0	0
+GYR-Z14	MISC	deg/s	dps	n/a	n/a	Acquisition-device Z-axis angular velocity from module 14 over the right lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	14	right	lateral gastrocnemius	gyroscope	Z	good	n/a	0	0.00571174377	0	0
+ACC-X14	MISC	g	g	n/a	n/a	Acquisition-device X-axis acceleration from module 14 over the right lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	14	right	lateral gastrocnemius	accelerometer	X	good	n/a	0	0.00115658363	0	0
+ACC-Y14	MISC	g	g	n/a	n/a	Acquisition-device Y-axis acceleration from module 14 over the right lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	14	right	lateral gastrocnemius	accelerometer	Y	good	n/a	0	7.11743772e-05	0	0
+ACC-Z14	MISC	g	g	n/a	n/a	Acquisition-device Z-axis acceleration from module 14 over the right lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	14	right	lateral gastrocnemius	accelerometer	Z	good	n/a	0	0.000729537367	0	0
+MAG-X14	MISC	G	Gs	n/a	n/a	Acquisition-device X-axis magnetic field from module 14 over the right lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	14	right	lateral gastrocnemius	magnetometer	X	good	n/a	0	0	0	0
+MAG-Y14	MISC	G	Gs	n/a	n/a	Acquisition-device Y-axis magnetic field from module 14 over the right lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	14	right	lateral gastrocnemius	magnetometer	Y	good	n/a	0	0.000195729537	0	0
+MAG-Z14	MISC	G	Gs	n/a	n/a	Acquisition-device Z-axis magnetic field from module 14 over the right lateral gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	14	right	lateral gastrocnemius	magnetometer	Z	good	n/a	0	0.00475088968	0	0
+EMG15	EMG	uV	uV/mm	n/a	n/a	Surface EMG recorded over the right medial gastrocnemius (module 15).	1000.0	bad	Automatically detected by S02 whole-channel QC; see qc_reasons. Raw samples are retained unchanged.	15	right	medial gastrocnemius	surface EMG	n/a	bad	excessive_digital_rail;continuous_digital_rail	0	2.13523132e-05	0.514604982	162.311
+GYR-X15	MISC	deg/s	dps	n/a	n/a	Acquisition-device X-axis angular velocity from module 15 over the right medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	15	right	medial gastrocnemius	gyroscope	X	good	n/a	0	0.0065480427	0	0
+GYR-Y15	MISC	deg/s	dps	n/a	n/a	Acquisition-device Y-axis angular velocity from module 15 over the right medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	15	right	medial gastrocnemius	gyroscope	Y	good	n/a	0	0.00306049822	0	0
+GYR-Z15	MISC	deg/s	dps	n/a	n/a	Acquisition-device Z-axis angular velocity from module 15 over the right medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	15	right	medial gastrocnemius	gyroscope	Z	good	n/a	0	0.00951957295	0	0
+ACC-X15	MISC	g	g	n/a	n/a	Acquisition-device X-axis acceleration from module 15 over the right medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	15	right	medial gastrocnemius	accelerometer	X	good	n/a	0	0.00304270463	0	0
+ACC-Y15	MISC	g	g	n/a	n/a	Acquisition-device Y-axis acceleration from module 15 over the right medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	15	right	medial gastrocnemius	accelerometer	Y	good	n/a	0	0	0	0
+ACC-Z15	MISC	g	g	n/a	n/a	Acquisition-device Z-axis acceleration from module 15 over the right medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	15	right	medial gastrocnemius	accelerometer	Z	good	n/a	0	0.00142348754	0	0
+MAG-X15	MISC	G	Gs	n/a	n/a	Acquisition-device X-axis magnetic field from module 15 over the right medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	15	right	medial gastrocnemius	magnetometer	X	good	n/a	0	0	0	0
+MAG-Y15	MISC	G	Gs	n/a	n/a	Acquisition-device Y-axis magnetic field from module 15 over the right medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	15	right	medial gastrocnemius	magnetometer	Y	good	n/a	0	0	0	0
+MAG-Z15	MISC	G	Gs	n/a	n/a	Acquisition-device Z-axis magnetic field from module 15 over the right medial gastrocnemius; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	15	right	medial gastrocnemius	magnetometer	Z	good	n/a	0	0	0	0
+EMG16	EMG	uV	uV/mm	n/a	n/a	Surface EMG recorded over the right soleus (module 16).	1000.0	good	n/a	16	right	soleus	surface EMG	n/a	good	n/a	0	8.89679715e-06	0	0
+GYR-X16	MISC	deg/s	dps	n/a	n/a	Acquisition-device X-axis angular velocity from module 16 over the right soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	16	right	soleus	gyroscope	X	good	n/a	0	0.00208185053	0	0
+GYR-Y16	MISC	deg/s	dps	n/a	n/a	Acquisition-device Y-axis angular velocity from module 16 over the right soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	16	right	soleus	gyroscope	Y	good	n/a	0	0.0015480427	0	0
+GYR-Z16	MISC	deg/s	dps	n/a	n/a	Acquisition-device Z-axis angular velocity from module 16 over the right soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	16	right	soleus	gyroscope	Z	good	n/a	0	0.00861209964	0	0
+ACC-X16	MISC	g	g	n/a	n/a	Acquisition-device X-axis acceleration from module 16 over the right soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	16	right	soleus	accelerometer	X	good	n/a	0	0.000195729537	0	0
+ACC-Y16	MISC	g	g	n/a	n/a	Acquisition-device Y-axis acceleration from module 16 over the right soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	16	right	soleus	accelerometer	Y	good	n/a	0	0	0	0
+ACC-Z16	MISC	g	g	n/a	n/a	Acquisition-device Z-axis acceleration from module 16 over the right soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	16	right	soleus	accelerometer	Z	good	n/a	0	0.00211743772	0	0
+MAG-X16	MISC	G	Gs	n/a	n/a	Acquisition-device X-axis magnetic field from module 16 over the right soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	16	right	soleus	magnetometer	X	good	n/a	0	0.00266903915	0	0
+MAG-Y16	MISC	G	Gs	n/a	n/a	Acquisition-device Y-axis magnetic field from module 16 over the right soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	16	right	soleus	magnetometer	Y	good	n/a	0	0.0101245552	0	0
+MAG-Z16	MISC	G	Gs	n/a	n/a	Acquisition-device Z-axis magnetic field from module 16 over the right soleus; anatomical axis orientation and positive direction are unavailable.	1000.0	good	n/a	16	right	soleus	magnetometer	Z	good	n/a	0	0	0	0
