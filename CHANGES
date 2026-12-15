@@ -1,2 +1,5 @@
+1.0.1 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.0 2026-12-13
   - Initial redistribution of Figshare 10.6084/m9.figshare.32002830.v1, source archive 1.0.3. All recordings and event/channel metadata retained; demographic, clinical, scans, and code files omitted. BDF patient/recording headers anonymized.
