@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A multimodal EEG–EMG–IMU dataset of lower-limb locomotion in stroke patients and healthy adults",
-  "description": "A raw, BIDS-formatted multimodal dataset of synchronized continuous EEG, EMG, and IMU recordings from 70 participants (40 stroke patients and 30 healthy adults) performing lower-limb locomotion tasks. The tasks are level walking, obstacle crossing, step ascent, and step descent. Each recording has 139 channels sampled at 1000 Hz (59 EEG, 8 EMG, 72 IMU), with event tables and channel metadata, which supports research on gait and motor control after stroke.",
-  "methods_description": "Each participant completed one locomotion recording session. Signals were acquired at 1000 Hz with 59 EEG channels (CPz reference, AFz ground), 8 EMG channels, and 72 IMU channels stored as MISC. Recordings were exported to BIDS with MNE-BIDS without filtering, resampling, or sample-value transformation. Walking, obstacle-crossing, and step-ascent onsets were reviewed offline.",
+  "description": "A raw multimodal dataset of synchronized continuous EEG, EMG, and IMU recordings from 70 participants (40 stroke patients and 30 healthy adults) performing lower-limb locomotion tasks. Tasks include level walking, obstacle crossing, step ascent, and step descent. Each recording has 139 channels (59 EEG, 8 EMG, 72 IMU) sampled at 1000 Hz, and is organized in BIDS with event annotations.",
+  "methods_description": "Synchronized EEG (59 channels, CPz reference, AFz ground), EMG (8 channels), and IMU (72 channels) were recorded at 1000 Hz during one locomotion session per participant. Recordings were exported to BIDS with MNE-BIDS without filtering, resampling, or sample-value transformation. Walking, obstacle-crossing, and step-ascent onsets were reviewed offline.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,7 +20,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "EMG"
@@ -75,5 +78,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "19f9d776fcb01d73a860f140ec72d6d0d9eadd5d1ffc527b71c4cb1d430c454c"
+  "source_hash": "9d24ab80ce07597b1a1c221f36ddc531283fdc046fccd306038fe4a345df808d"
 }
