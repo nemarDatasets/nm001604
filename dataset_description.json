@@ -1,5 +1,5 @@
 {
-  "Name": "A multimodal EEG\u2013EMG\u2013IMU dataset of lower-limb locomotion in stroke patients and healthy adults",
+  "Name": "A multimodal EEG–EMG–IMU dataset of lower-limb locomotion in stroke patients and healthy adults",
   "BIDSVersion": "1.7.0",
   "DatasetType": "raw",
   "GeneratedBy": [
@@ -49,5 +49,6 @@
   "EthicsApprovals": [
     "The study was approved by the Ethics Committee of Xuanwu Hospital, Capital Medical University."
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.1",
+  "DatasetDOI": "10.82901/nemar.nm001604"
 }
