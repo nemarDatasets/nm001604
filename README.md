@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001604-blue)](https://doi.org/10.82901/nemar.nm001604)
+
 # A multimodal EEG–EMG–IMU dataset of lower-limb locomotion in stroke patients and healthy adults
 
 This raw dataset contains synchronized continuous EEG, EMG, and IMU signals from 70 participants performing lower-limb locomotion tasks. It preserves all 70 BDF recordings from source archive version 1.0.3, deposited as Figshare version 1: https://doi.org/10.6084/m9.figshare.32002830.v1.
