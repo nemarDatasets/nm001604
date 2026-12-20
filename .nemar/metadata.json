@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A multimodal EEG–EMG–IMU dataset of lower-limb locomotion in stroke patients and healthy adults",
-  "description": "A raw multimodal dataset of synchronized continuous EEG, EMG, and IMU recordings from 70 participants (40 stroke patients and 30 healthy adults) performing lower-limb locomotion tasks. Tasks include level walking, obstacle crossing, step ascent, and step descent. Each recording has 139 channels (59 EEG, 8 EMG, 72 IMU) sampled at 1000 Hz, and is organized in BIDS with event annotations.",
-  "methods_description": "Synchronized EEG (59 channels, CPz reference, AFz ground), EMG (8 channels), and IMU (72 channels) were recorded at 1000 Hz during one locomotion session per participant. Recordings were exported to BIDS with MNE-BIDS without filtering, resampling, or sample-value transformation. Walking, obstacle-crossing, and step-ascent onsets were reviewed offline.",
+  "description": "A multimodal dataset of synchronized continuous EEG, EMG, and IMU recordings from 70 participants (40 stroke patients and 30 healthy adults) performing lower-limb locomotion tasks. Tasks include level walking, obstacle crossing, step ascent, and step descent. Each recording has 59 EEG, 8 EMG, and 72 IMU channels sampled at 1000 Hz, and the dataset is released in BIDS format with event annotations and channel metadata.",
+  "methods_description": "Each participant completed one session with one locomotion recording. Signals were acquired at 1000 Hz with 59 EEG channels (reference CPz, ground AFz), 8 EMG channels, and 72 IMU channels (acceleration, angular velocity, magnetic field). Walking, obstacle-crossing, and step-ascent onsets were reviewed offline. BDF files were organized with MNE-BIDS without filtering or resampling, and header dates and free text were anonymized.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,13 +37,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
-      "term": "locomotion"
-    },
-    {
       "term": "gait"
     },
     {
-      "term": "lower limb"
+      "term": "lower-limb locomotion"
+    },
+    {
+      "term": "obstacle crossing"
     }
   ],
   "related_identifiers": [
@@ -76,7 +76,8 @@
     ".json",
     ".md",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "9d24ab80ce07597b1a1c221f36ddc531283fdc046fccd306038fe4a345df808d"
+  "source_hash": "9c7e56fc10565c5dd14ecbef06cf0fd3ba15e32af2d9c65f159f3a6dcdc8f0d3"
 }
